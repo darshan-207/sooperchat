@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "645193064024",
+    "project_id": "superchat-3378a",
+    "storage_bucket": "superchat-3378a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645193064024:android:56eddd94df151c4066342d",
+        "android_client_info": {
+          "package_name": "com.superchat.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "645193064024-m0n2gqn2bcd3ahrjdnj9ve0n9k6ihf8k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARbqunKVSQEBGHQ89JrO6jlVi_DrsJ0e8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "645193064024-m0n2gqn2bcd3ahrjdnj9ve0n9k6ihf8k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
